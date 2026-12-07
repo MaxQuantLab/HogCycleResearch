@@ -4,10 +4,10 @@ import vm from 'node:vm';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),A=require('../dist/analytics.js');
 const D=JSON.parse(fs.readFileSync('dist/data.json','utf8')),html=fs.readFileSync('dist/index.html','utf8');
-assert.equal(D.catalog.length,63);assert.equal(D.observations.length,1878);
+assert.equal(D.catalog.length,63);assert.equal(D.observations.length,1889);
 assert.deepEqual(D.history,['2016-01','2025-12']);
-assert.equal(D.weeklyObservations.length,54);
-assert.equal(D.weeklySources.length,10);
+assert.equal(D.weeklyObservations.length,69);
+assert.equal(D.weeklySources.length,13);
 assert.equal(D.weeklyObservations.find(r=>r.metric==='hog'&&r.sampleDate==='2026-11-19').value,9.95);
 assert.equal(D.weeklyObservations.find(r=>r.metric==='slaughter_purchase'&&r.periodEnd==='2026-11-22').value,10.85);
 assert.equal(D.weeklyObservations.find(r=>r.metric==='slaughter_white'&&r.periodEnd==='2026-11-15').value,14.18);
@@ -21,7 +21,7 @@ for(const r of D.weeklyObservations){
  if(r.periodStart)assert.ok(r.periodStart<=r.periodEnd&&r.periodEnd===r.sampleDate);
 }
 assert.equal(D.weeklyObservations.find(r=>r.metric==='hog'&&r.sampleDate==='2026-11-05').value,10.11);
-assert.equal(D.observations.some(r=>r.date==='2026-10'&&r.metric==='hog'),false);
+assert.equal(D.observations.some(r=>r.date==='2026-11'&&r.metric==='hog'),false);
 assert.equal(D.observations.some(r=>r.date.length!==7),false);
 
 assert.equal(D.observations.filter(o=>o.date<'2021-01').length,311);
@@ -30,8 +30,8 @@ const catalog=Object.fromEntries(D.catalog.map(c=>[c.id,c]));
 for(const o of D.observations){assert.ok(catalog[o.metric]);assert.match(o.date,/^(201[6-9]|202[0-6])-(0[1-9]|1[0-2])$/);assert.ok(o.date<=D.asOf.slice(0,7));assert.ok(Number.isFinite(o.value));assert.match(o.url,/^https:\/\//);if(!o.metric.includes('profit')&&!o.metric.endsWith('_ppi'))assert.ok(o.value>=0);}
 assert.equal(A.series(D,'ratio_mara').filter(o=>o.date>='2021-01'&&o.date<='2025-12').length,59);
 assert.equal(A.series(D,'ratio_mara').find(o=>o.date==='2024-10'),undefined);
-assert.equal(A.series(D,'ratio_mara').at(-1).value,4.66);
-assert.equal(A.series(D,'hog').at(-1).publishedAt,'2026-11-06');
+assert.equal(A.series(D,'ratio_mara').at(-1).value,4.45);
+assert.equal(A.series(D,'hog').at(-1).publishedAt,'2026-12-04');
 assert.equal(A.series(D,'sows').at(-1).value,3602);
 assert.equal(A.series(D,'pork_ytd').at(-1).value,4508);
 assert.equal(A.series(D,'pork_annual').at(-1).date,'2025-12');
@@ -78,11 +78,11 @@ const context=vm.createContext({window,document,location,history:{replaceState:(
 vm.runInContext(fs.readFileSync('dist/app.js','utf8'),context);
 assert.match(nodes.get('weekly-body').innerHTML,/2026-11-05/);
 assert.match(nodes.get('weekly-body').innerHTML,/10.11/);
-assert.match(nodes.get('weekly-summary').textContent,/54条独立周度/);
-assert.equal((nodes.get('weekly-body').innerHTML.match(/<tr>/g)||[]).length,54);
-assert.match(nodes.get('kpis').innerHTML,/11\.42/);assert.match(nodes.get('overview-chart').innerHTML,/<svg/);assert.match(nodes.get('heatmap').innerHTML,/2024-10/);assert.match(nodes.get('heatmap').innerHTML,/2016-01/);assert.match(nodes.get('heatmap').innerHTML,/2026-12/);assert.equal((nodes.get('heatmap').innerHTML.match(/data-date=/g)||[]).length,132);assert.match(nodes.get('future-result').innerHTML,/170,880/);assert.equal(registered.size,2);assert.match(nodes.get('pigfeed-bars').innerHTML,/16,639\.4/);assert.match(nodes.get('overview-coverage').textContent,/12项年度/);
+assert.match(nodes.get('weekly-summary').textContent,/69条独立周度/);
+assert.equal((nodes.get('weekly-body').innerHTML.match(/<tr>/g)||[]).length,69);
+assert.match(nodes.get('kpis').innerHTML,/10\.77/);assert.match(nodes.get('overview-chart').innerHTML,/<svg/);assert.match(nodes.get('heatmap').innerHTML,/2024-10/);assert.match(nodes.get('heatmap').innerHTML,/2016-01/);assert.match(nodes.get('heatmap').innerHTML,/2026-12/);assert.equal((nodes.get('heatmap').innerHTML.match(/data-date=/g)||[]).length,132);assert.match(nodes.get('future-result').innerHTML,/170,880/);assert.equal(registered.size,2);assert.match(nodes.get('pigfeed-bars').innerHTML,/16,639\.4/);assert.match(nodes.get('overview-coverage').textContent,/12项年度/);
 for(const id of ['overview-period','trajectory-period','lab-period'])assert.equal(nodes.get(id).value,'all');
-assert.match(nodes.get('hog-trend').innerHTML,/2026-09/);assert.match(nodes.get('overview-chart').innerHTML,/2026-09/);
+assert.match(nodes.get('hog-trend').innerHTML,/2026-10/);assert.match(nodes.get('overview-chart').innerHTML,/2026-10/);
 elements.find(e=>e.dataset.pair==='hog,corn,index').onclick();assert.equal(nodes.get('lab-period').value,'all');
 for(const id of ['sows-trend','hog-trend','pork-trend'])assert.match(nodes.get(id).innerHTML,/<svg/);
 assert.equal((nodes.get('pork-trend').innerHTML.match(/class="chart-point"/g)||[]).length,10);
@@ -105,3 +105,7 @@ assert.equal(window.HogSite.downloadCsv(A.series(D,'ratio_mara').filter(o=>o.dat
 for(const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)){if(!/^(https:|data:)/.test(m[1]))assert.ok(fs.existsSync('dist/'+m[1]),'Missing asset '+m[1]);}
 assert.equal(new Set(elements.filter(e=>e.id).map(e=>e.id)).size,elements.filter(e=>e.id).length);
 console.log(JSON.stringify({status:'passed',metrics:D.catalog.length,observations:D.observations.length,weeklyObservations:D.weeklyObservations.length,sources:D.sources.length,pairs:idx.pairs.length,lagPairs:lagged.pairs.length,checks:'Data integrity, exact calendar alignment, missing periods, annual coverage, correlation math, futures calculations, app initialization, filtering, pagination, CSV, and shared tool state',limitations:'Visual browser QA and a supported WebMCP browser context unavailable; DOM and registry checks use an adapter.'},null,2));
+
+assert.equal(A.series(D,'hog').at(-1).value,10.77);
+assert.equal(D.weeklyObservations.find(r=>r.metric==='hog'&&r.sampleDate==='2026-11-26').value,10.26);
+assert.equal(D.weeklyObservations.find(r=>r.metric==='ndrc_ratio'&&r.sampleDate==='2026-11-18').value,4.02);

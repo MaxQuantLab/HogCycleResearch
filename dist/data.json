@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-07",
   "history": [
     "2016-01",
     "2025-12"
@@ -15,18 +15,18 @@
       "effect": "现货价格基准；与出场价分开比较。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 79,
+      "count": 80,
       "historyCount": 70,
       "latest": {
         "metric": "hog",
-        "date": "2026-09",
-        "value": 11.42,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 10.77,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "-17.3%",
-        "mom": "0.5%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "-14.3%",
+        "mom": "-5.7%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -41,18 +41,18 @@
       "effect": "消费端价格；传导通常慢于生猪价格。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 90,
+      "count": 91,
       "historyCount": 81,
       "latest": {
         "metric": "pork",
-        "date": "2026-09",
-        "value": 21.17,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 20.68,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "-13.6%",
-        "mom": "0.8%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "-11.7%",
+        "mom": "-2.3%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -67,18 +67,18 @@
       "effect": "反映补栏意愿，也影响外购仔猪育肥成本。",
       "lag": "约5—6个月",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 92,
+      "count": 93,
       "historyCount": 83,
       "latest": {
         "metric": "piglet",
-        "date": "2026-09",
-        "value": 20.51,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 18.72,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "-31.8%",
-        "mom": "-6.4%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "-27.4%",
+        "mom": "-8.7%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -93,18 +93,18 @@
       "effect": "成本下降可缓解亏损，也可能延缓退出。",
       "lag": "当期及后续育肥周期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 76,
+      "count": 77,
       "historyCount": 67,
       "latest": {
         "metric": "corn",
-        "date": "2026-09",
-        "value": 2.45,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 2.42,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
+        "note": "全国500个县集贸市场和采集点；10月月均。",
         "yoy": "-1.6%",
-        "mom": "-0.4%",
-        "publishedAt": "2026-11-06"
+        "mom": "-1.2%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -119,18 +119,18 @@
       "effect": "成本下降可缓解亏损，也可能延缓退出。",
       "lag": "当期及后续育肥周期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 67,
+      "count": 68,
       "historyCount": 58,
       "latest": {
         "metric": "meal",
-        "date": "2026-09",
-        "value": 3.38,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 3.43,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "2.4%",
-        "mom": "4.0%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "4.9%",
+        "mom": "1.5%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -145,18 +145,18 @@
       "effect": "成本下降可缓解亏损，也可能延缓退出。",
       "lag": "当期及后续育肥周期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 77,
+      "count": 78,
       "historyCount": 68,
       "latest": {
         "metric": "feed",
-        "date": "2026-09",
-        "value": 3.36,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 3.37,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "-0.9%",
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "0.0%",
         "mom": "0.3%",
-        "publishedAt": "2026-11-06"
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -171,18 +171,18 @@
       "effect": "相对价格改变消费者选择，影响方向取决于替代关系。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 43,
+      "count": 44,
       "historyCount": 34,
       "latest": {
         "metric": "chicken",
-        "date": "2026-09",
-        "value": 22.47,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 22.34,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
+        "note": "全国500个县集贸市场和采集点；10月月均。",
         "yoy": "-0.4%",
-        "mom": "0.2%",
-        "publishedAt": "2026-11-06"
+        "mom": "-0.6%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -197,18 +197,18 @@
       "effect": "相对价格改变消费者选择，影响方向取决于替代关系。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 67,
+      "count": 68,
       "historyCount": 58,
       "latest": {
         "metric": "beef",
-        "date": "2026-09",
-        "value": 76.24,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 77.72,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "7.5%",
-        "mom": "2.6%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "9.0%",
+        "mom": "1.9%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -223,18 +223,18 @@
       "effect": "相对价格改变消费者选择，影响方向取决于替代关系。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 67,
+      "count": 68,
       "historyCount": 58,
       "latest": {
         "metric": "lamb",
-        "date": "2026-09",
-        "value": 73.95,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 74.92,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "6.3%",
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "6.1%",
         "mom": "1.3%",
-        "publishedAt": "2026-11-06"
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -249,18 +249,18 @@
       "effect": "相对价格改变消费者选择，影响方向取决于替代关系。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 65,
+      "count": 66,
       "historyCount": 56,
       "latest": {
         "metric": "egg",
-        "date": "2026-09",
-        "value": 11.65,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 10.68,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "全国500个县集贸市场和采集点；9月月均。",
-        "yoy": "27.3%",
-        "mom": "4.3%",
-        "publishedAt": "2026-11-06"
+        "note": "全国500个县集贸市场和采集点；10月月均。",
+        "yoy": "20.4%",
+        "mom": "-8.3%",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -275,18 +275,18 @@
       "effect": "衡量相对价格与养殖压力，不能单独判断估值或买点。",
       "lag": "当期",
       "agency": "农业农村部 / 全国畜牧总站",
-      "count": 95,
+      "count": 96,
       "historyCount": 86,
       "latest": {
         "metric": "ratio_mara",
-        "date": "2026-09",
-        "value": 4.66,
-        "url": "https://www.nahs.org.cn/jcyj/scxs/202611/t20261106_475450.htm",
+        "date": "2026-10",
+        "value": 4.45,
+        "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
         "method": "原表",
-        "note": "集贸市场月报原值；较上月上升0.04个点。",
-        "yoy": null,
-        "mom": null,
-        "publishedAt": "2026-11-06"
+        "note": "集贸市场监测口径；10月月度猪粮比，较9月下降0.21个点；不与发改委口径混接。",
+        "yoy": "—",
+        "mom": "下降0.21个点",
+        "publishedAt": "2026-12-04"
       },
       "expectedHistory": 120,
       "coverageNote": "缺失期不填充，原表同期值与上月值保留提取方式。"
@@ -2342,6 +2342,17 @@
       "publishedAt": "2026-11-06"
     },
     {
+      "metric": "beef",
+      "date": "2026-10",
+      "value": 77.72,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "9.0%",
+      "mom": "1.9%",
+      "publishedAt": "2026-12-04"
+    },
+    {
       "metric": "beef_annual",
       "date": "2016-12",
       "value": 717.0,
@@ -2971,6 +2982,17 @@
       "yoy": "-0.4%",
       "mom": "0.2%",
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "chicken",
+      "date": "2026-10",
+      "value": 22.34,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "-0.4%",
+      "mom": "-0.6%",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "city_white",
@@ -4236,6 +4258,17 @@
       "publishedAt": "2026-11-06"
     },
     {
+      "metric": "corn",
+      "date": "2026-10",
+      "value": 2.42,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "-1.6%",
+      "mom": "-1.2%",
+      "publishedAt": "2026-12-04"
+    },
+    {
       "metric": "corn_annual",
       "date": "2016-12",
       "value": 4391.0,
@@ -5035,6 +5068,17 @@
       "yoy": "27.3%",
       "mom": "4.3%",
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "egg",
+      "date": "2026-10",
+      "value": 10.68,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "20.4%",
+      "mom": "-8.3%",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "eggs_annual",
@@ -6300,6 +6344,17 @@
       "publishedAt": "2026-11-06"
     },
     {
+      "metric": "feed",
+      "date": "2026-10",
+      "value": 3.37,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "0.0%",
+      "mom": "0.3%",
+      "publishedAt": "2026-12-04"
+    },
+    {
       "metric": "gilt",
       "date": "2021-08",
       "value": 49.31,
@@ -7541,6 +7596,17 @@
       "yoy": "-17.3%",
       "mom": "0.5%",
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "hog",
+      "date": "2026-10",
+      "value": 10.77,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "-14.3%",
+      "mom": "-5.7%",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "hog_farm",
@@ -9669,6 +9735,17 @@
       "publishedAt": "2026-11-06"
     },
     {
+      "metric": "lamb",
+      "date": "2026-10",
+      "value": 74.92,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "6.1%",
+      "mom": "1.3%",
+      "publishedAt": "2026-12-04"
+    },
+    {
       "metric": "lamb_annual",
       "date": "2016-12",
       "value": 459.0,
@@ -11392,6 +11469,17 @@
       "yoy": "2.4%",
       "mom": "4.0%",
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "meal",
+      "date": "2026-10",
+      "value": 3.43,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "4.9%",
+      "mom": "1.5%",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "meat_annual",
@@ -13660,6 +13748,17 @@
       "publishedAt": "2026-11-06"
     },
     {
+      "metric": "piglet",
+      "date": "2026-10",
+      "value": 18.72,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "-27.4%",
+      "mom": "-8.7%",
+      "publishedAt": "2026-12-04"
+    },
+    {
       "metric": "population_annual",
       "date": "2021-12",
       "value": 141260,
@@ -14609,6 +14708,17 @@
       "yoy": "-13.6%",
       "mom": "0.8%",
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "pork",
+      "date": "2026-10",
+      "value": 20.68,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "全国500个县集贸市场和采集点；10月月均。",
+      "yoy": "-11.7%",
+      "mom": "-2.3%",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "pork_annual",
@@ -16001,6 +16111,17 @@
       "yoy": null,
       "mom": null,
       "publishedAt": "2026-11-06"
+    },
+    {
+      "metric": "ratio_mara",
+      "date": "2026-10",
+      "value": 4.45,
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "method": "原表",
+      "note": "集贸市场监测口径；10月月度猪粮比，较9月下降0.21个点；不与发改委口径混接。",
+      "yoy": "—",
+      "mom": "下降0.21个点",
+      "publishedAt": "2026-12-04"
     },
     {
       "metric": "ratio_ndrc",
@@ -21085,6 +21206,51 @@
       "note": "2026-11-09至2026-11-15周均价；不代表11月月均。"
     },
     {
+      "metric": "ndrc_corn",
+      "name": "玉米批发价",
+      "value": 2.36,
+      "sampleDate": "2026-11-18",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "国家发展改革委价格监测中心；生猪出场/玉米批发口径",
+      "publishedAt": "2026-11-30",
+      "url": "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2127286803590332418",
+      "method": "原表",
+      "yoy": "—",
+      "mom": "0.0%",
+      "note": "较11月4日的周环比；与集贸月均猪粮比分开，不填入月历。"
+    },
+    {
+      "metric": "ndrc_hog",
+      "name": "生猪出场价",
+      "value": 9.48,
+      "sampleDate": "2026-11-18",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "国家发展改革委价格监测中心；生猪出场/玉米批发口径",
+      "publishedAt": "2026-11-30",
+      "url": "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2127286803590332418",
+      "method": "原表",
+      "yoy": "—",
+      "mom": "2.05%",
+      "note": "较11月4日的周环比；与集贸月均猪粮比分开，不填入月历。"
+    },
+    {
+      "metric": "ndrc_ratio",
+      "name": "猪粮比 · 发改委周报",
+      "value": 4.02,
+      "sampleDate": "2026-11-18",
+      "frequency": "周度采集点报价",
+      "unit": "倍",
+      "scope": "国家发展改革委价格监测中心；生猪出场/玉米批发口径",
+      "publishedAt": "2026-11-30",
+      "url": "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2127286803590332418",
+      "method": "原表",
+      "yoy": "—",
+      "mom": "2.03%",
+      "note": "较11月4日的周环比；与集贸月均猪粮比分开，不填入月历。"
+    },
+    {
       "metric": "beef",
       "name": "牛肉集贸价",
       "value": 79.14,
@@ -21267,11 +21433,196 @@
       "yoy": "-17.0%",
       "mom": "1.2%",
       "note": "2026-11-16至2026-11-22周均价；不代表11月月均。"
+    },
+    {
+      "metric": "beef",
+      "name": "牛肉集贸价",
+      "value": 79.49,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "11.5%",
+      "mom": "0.4%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "chicken",
+      "name": "鸡肉集贸价",
+      "value": 22.11,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-1.0%",
+      "mom": "0.0%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "corn",
+      "name": "玉米集贸价",
+      "value": 2.39,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-1.6%",
+      "mom": "-0.4%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "egg",
+      "name": "鸡蛋集贸价",
+      "value": 10.27,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "19.6%",
+      "mom": "-1.1%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "feed",
+      "name": "育肥猪配合饲料价",
+      "value": 3.34,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-0.3%",
+      "mom": "0.0%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "hog",
+      "name": "生猪集贸价",
+      "value": 10.26,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-16.8%",
+      "mom": "3.1%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "lamb",
+      "name": "羊肉集贸价",
+      "value": 76.04,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "6.5%",
+      "mom": "0.3%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "meal",
+      "name": "豆粕集贸价",
+      "value": 3.35,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "1.8%",
+      "mom": "0.0%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "piglet",
+      "name": "仔猪集贸价",
+      "value": 16.77,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-29.8%",
+      "mom": "0.3%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "pork",
+      "name": "猪肉集贸价",
+      "value": 19.98,
+      "sampleDate": "2026-11-26",
+      "frequency": "周度采集点报价",
+      "unit": "元/公斤",
+      "scope": "全国500个县集贸市场和采集点",
+      "publishedAt": "2026-12-03",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+      "method": "原表",
+      "yoy": "-12.6%",
+      "mom": "0.8%",
+      "note": "采集日报价；不代表当月均价。"
+    },
+    {
+      "metric": "slaughter_purchase",
+      "name": "定点屠宰企业生猪收购价",
+      "value": 11.13,
+      "sampleDate": "2026-11-29",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "frequency": "周度期间均价",
+      "unit": "元/公斤",
+      "scope": "全国生猪定点屠宰企业",
+      "publishedAt": "2026-12-04",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261204_6490008.htm",
+      "method": "原表",
+      "yoy": "-15.1%",
+      "mom": "2.6%",
+      "note": "2026-11-16至2026-11-22周均价；不代表11月月均。"
+    },
+    {
+      "metric": "slaughter_white",
+      "name": "定点屠宰企业白条肉出厂价",
+      "value": 14.7,
+      "sampleDate": "2026-11-29",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "frequency": "周度期间均价",
+      "unit": "元/公斤",
+      "scope": "全国生猪定点屠宰企业",
+      "publishedAt": "2026-12-04",
+      "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261204_6490008.htm",
+      "method": "原表",
+      "yoy": "-14.2%",
+      "mom": "2.4%",
+      "note": "2026-11-16至2026-11-22周均价；不代表11月月均。"
     }
   ],
   "weeklySources": [
     "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2119599124664860674",
     "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2121148878599274498",
+    "https://www.jgjcndrc.org.cn/detail?clmId=1836667772799598593&tId=2127286803590332418",
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261110_6489341.htm",
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261113_6489431.htm",
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261113_6489432.htm",
@@ -21279,7 +21630,9 @@
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261118_6489557.htm",
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261125_6489725.htm",
     "https://xmsyj.moa.gov.cn/jcyj/202611/t20261126_6489774.htm",
-    "https://xmsyj.moa.gov.cn/jcyj/202611/t20261126_6489775.htm"
+    "https://xmsyj.moa.gov.cn/jcyj/202611/t20261126_6489775.htm",
+    "https://xmsyj.moa.gov.cn/jcyj/202612/t20261203_6489958.htm",
+    "https://xmsyj.moa.gov.cn/jcyj/202612/t20261204_6490008.htm"
   ],
   "gaps": [
     {
@@ -22285,6 +22638,12 @@
       "records": 11,
       "first": "2026-09",
       "last": "2026-09"
+    },
+    {
+      "url": "https://www.nahs.org.cn/jcyj/scxs/202612/t20261204_476150.htm",
+      "records": 11,
+      "first": "2026-10",
+      "last": "2026-10"
     },
     {
       "url": "https://www.ndrc.gov.cn/fgsj/tjsj/jjsjgl1/202301/t20230131_1348088.html",
